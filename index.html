@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PG Play</title>
+<meta name="description" content="PG Play makes cozy, relaxing mobile puzzle games.">
+<link rel="icon" href="catcafe-icon.png">
+<style>
+  :root {
+    --bg: #f7efe4;
+    --card: #fffaf3;
+    --text: #3b2a22;
+    --muted: #7a6558;
+    --accent: #c8745a;
+    --line: #ead9c6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1f1a17;
+      --card: #2a2320;
+      --text: #f3e8dc;
+      --muted: #bba89a;
+      --accent: #e39a7f;
+      --line: #3c322d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 16px 32px; }
+  header h1 { margin: 0; font-size: 32px; letter-spacing: -0.5px; }
+  header p { margin: 4px 0 0; color: var(--muted); }
+  .app {
+    display: flex; gap: 20px; align-items: center;
+    margin-top: 32px; padding: 20px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+  }
+  .app img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+  .app h2 { margin: 0 0 4px; font-size: 20px; }
+  .app p { margin: 0 0 12px; color: var(--muted); }
+  .btn {
+    display: inline-block; padding: 10px 16px; border-radius: 999px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: 600;
+  }
+  .links { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  .links a { color: var(--text); }
+  @media (max-width: 420px) {
+    .app { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>PG Play</h1>
+    <p>Cozy, relaxing mobile puzzle games.</p>
+  </header>
+
+  <section class="app">
+    <img src="catcafe-icon.png" alt="Cat Café: Drink Sort app icon">
+    <div>
+      <h2>Cat Café: Drink Sort</h2>
+      <p>Pour, sort and serve drinks in a cozy café full of sleepy cats. A calm color-sorting puzzle with no timers.</p>
+      <a class="btn" href="https://apps.apple.com/us/app/cat-caf%C3%A9-drink-sort/id6839352606">View on the App Store</a>
+    </div>
+  </section>
+
+  <p class="links">
+    <a href="https://lockedtundra11.github.io/catcafe-privacy/">Privacy Policy</a>
+    &nbsp;·&nbsp;
+    Contact: <a href="mailto:pgplaystudio@gmail.com">pgplaystudio@gmail.com</a>
+  </p>
+</main>
+</body>
+</html>
